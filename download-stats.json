@@ -1,7 +1,7 @@
 {
   "repository": "windvex/wisp-wallet-releases",
-  "generatedAt": "2026-12-18T19:04:01.827Z",
-  "totalDownloads": 197,
+  "generatedAt": "2026-12-20T06:40:15.087Z",
+  "totalDownloads": 198,
   "totalVersions": 16,
   "totalAssets": 17,
   "versions": [
@@ -62,11 +62,11 @@
       "publishedAt": "2026-07-26T07:18:17Z",
       "prerelease": true,
       "url": "https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.0-github.4",
-      "downloads": 43,
+      "downloads": 44,
       "apkAssets": [
         {
           "name": "wisp-wallet-v1.0.0-github.4-arm64.apk",
-          "downloads": 43,
+          "downloads": 44,
           "size": 67081250,
           "updatedAt": "2026-07-26T07:18:16Z",
           "url": "https://github.com/windvex/wisp-wallet-releases/releases/download/v1.0.0-github.4/wisp-wallet-v1.0.0-github.4-arm64.apk"
