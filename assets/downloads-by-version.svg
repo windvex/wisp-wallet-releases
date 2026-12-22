@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="836" viewBox="0 0 960 836" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="880" viewBox="0 0 960 880" role="img" aria-labelledby="title description">
   <title id="title">Wisp Wallet APK downloads by version</title>
-  <desc id="description">Bar chart generated from GitHub release asset download counts. Total 198 downloads across 16 versions.</desc>
+  <desc id="description">Bar chart generated from GitHub release asset download counts. Total 198 downloads across 17 versions.</desc>
   <style>
     .title { font: 700 24px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill: #1f2328; }
     .subtitle,.axis { font: 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill: #59636e; }
@@ -15,17 +15,17 @@
   </style>
   <rect width="100%" height="100%" rx="14" fill="#ffffff" fill-opacity="0"/>
   <text x="28" y="36" class="title">APK downloads by version</text>
-  <text x="28" y="58" class="subtitle">Exact GitHub asset counts · APK files only · updated 2026-12-20</text>
-  <line x1="250.00" y1="68" x2="250.00" y2="782" stroke="#d0d7de" stroke-dasharray="4 5"/>
-  <text x="250.00" y="806" text-anchor="middle" class="axis">0</text>
-  <line x1="402.59" y1="68" x2="402.59" y2="782" stroke="#d0d7de" stroke-dasharray="4 5"/>
-  <text x="402.59" y="806" text-anchor="middle" class="axis">20</text>
-  <line x1="562.81" y1="68" x2="562.81" y2="782" stroke="#d0d7de" stroke-dasharray="4 5"/>
-  <text x="562.81" y="806" text-anchor="middle" class="axis">41</text>
-  <line x1="715.41" y1="68" x2="715.41" y2="782" stroke="#d0d7de" stroke-dasharray="4 5"/>
-  <text x="715.41" y="806" text-anchor="middle" class="axis">61</text>
-  <line x1="868.00" y1="68" x2="868.00" y2="782" stroke="#d0d7de" stroke-dasharray="4 5"/>
-  <text x="868.00" y="806" text-anchor="middle" class="axis">81</text>
+  <text x="28" y="58" class="subtitle">Exact GitHub asset counts · APK files only · updated 2026-12-22</text>
+  <line x1="250.00" y1="68" x2="250.00" y2="826" stroke="#d0d7de" stroke-dasharray="4 5"/>
+  <text x="250.00" y="850" text-anchor="middle" class="axis">0</text>
+  <line x1="402.59" y1="68" x2="402.59" y2="826" stroke="#d0d7de" stroke-dasharray="4 5"/>
+  <text x="402.59" y="850" text-anchor="middle" class="axis">20</text>
+  <line x1="562.81" y1="68" x2="562.81" y2="826" stroke="#d0d7de" stroke-dasharray="4 5"/>
+  <text x="562.81" y="850" text-anchor="middle" class="axis">41</text>
+  <line x1="715.41" y1="68" x2="715.41" y2="826" stroke="#d0d7de" stroke-dasharray="4 5"/>
+  <text x="715.41" y="850" text-anchor="middle" class="axis">61</text>
+  <line x1="868.00" y1="68" x2="868.00" y2="826" stroke="#d0d7de" stroke-dasharray="4 5"/>
+  <text x="868.00" y="850" text-anchor="middle" class="axis">81</text>
   <text x="236" y="97" text-anchor="end" class="label">v1.0.0-github.1 · prerelease</text>
   <rect x="250" y="78" width="45.78" height="26" rx="6" fill="#2ea44f"/>
   <text x="305.78" y="97" class="value">6</text>
@@ -74,5 +74,8 @@
   <text x="236" y="757" text-anchor="end" class="label">v1.0.1-github.14</text>
   <rect x="250" y="738" width="45.78" height="26" rx="6" fill="#2ea44f"/>
   <text x="305.78" y="757" class="value">6</text>
-  <text x="559" y="826" text-anchor="middle" class="axis">Downloads</text>
+  <text x="236" y="801" text-anchor="end" class="label">v1.0.1-github.16</text>
+  <rect x="250" y="782" width="1.00" height="26" rx="6" fill="#2ea44f"/>
+  <text x="261.00" y="801" class="value">0</text>
+  <text x="559" y="870" text-anchor="middle" class="axis">Downloads</text>
 </svg>
