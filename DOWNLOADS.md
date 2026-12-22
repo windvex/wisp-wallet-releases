@@ -1,8 +1,8 @@
 # Wisp Wallet download statistics
 
-Updated: **2026-12-22T13:06:02.525Z**
+Updated: **2026-12-22T16:59:40.657Z**
 
-- Total APK downloads: **198**
+- Total APK downloads: **199**
 - Versions with APK assets: **17**
 - Uploaded APK assets counted: **18**
 
@@ -12,7 +12,7 @@ Updated: **2026-12-22T13:06:02.525Z**
 
 | Version | Published (UTC) | Channel | APK assets | Downloads |
 |---|---:|---|---:|---:|
-| [v1.0.1-github.16](https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.16) | 2026-12-22 | Stable | 1 | **0** |
+| [v1.0.1-github.16](https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.16) | 2026-12-22 | Stable | 1 | **1** |
 | [v1.0.1-github.14](https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.14) | 2026-12-14 | Stable | 1 | **6** |
 | [v1.0.1-github.13](https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.13) | 2026-12-14 | Stable | 1 | **2** |
 | [v1.0.1-github.11](https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.11) | 2026-11-14 | Stable | 1 | **14** |
@@ -36,7 +36,7 @@ Updated: **2026-12-22T13:06:02.525Z**
 
 | APK asset | Size | Downloads |
 |---|---:|---:|
-| [wisp-wallet-v1.0.1-github.16-arm64.apk](https://github.com/windvex/wisp-wallet-releases/releases/download/v1.0.1-github.16/wisp-wallet-v1.0.1-github.16-arm64.apk) | 57.3 MB | 0 |
+| [wisp-wallet-v1.0.1-github.16-arm64.apk](https://github.com/windvex/wisp-wallet-releases/releases/download/v1.0.1-github.16/wisp-wallet-v1.0.1-github.16-arm64.apk) | 57.3 MB | 1 |
 
 ### v1.0.1-github.14
 
