@@ -80,7 +80,7 @@
   <text x="236" y="845" text-anchor="end" class="label">v1.0.1-github.17</text>
   <rect x="250" y="826" width="7.63" height="26" rx="6" fill="#2ea44f"/>
   <text x="267.63" y="845" class="value">1</text>
-  <text x="236" y="889" text-anchor="end" class="label">v1.0.1-github.18 · prerelease</text>
+  <text x="236" y="889" text-anchor="end" class="label">v1.0.1-github.18</text>
   <rect x="250" y="870" width="1.00" height="26" rx="6" fill="#2ea44f"/>
   <text x="261.00" y="889" class="value">0</text>
   <text x="559" y="958" text-anchor="middle" class="axis">Downloads</text>
