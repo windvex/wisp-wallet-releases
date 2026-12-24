@@ -1,6 +1,6 @@
 {
   "repository": "windvex/wisp-wallet-releases",
-  "generatedAt": "2026-12-24T14:43:43.506Z",
+  "generatedAt": "2026-12-24T14:44:00.587Z",
   "totalDownloads": 203,
   "totalVersions": 21,
   "totalAssets": 22,
@@ -354,9 +354,9 @@
     },
     {
       "tag": "v1.0.1-github.23",
-      "name": "Wisp Wallet v1.0.1-github.23",
+      "name": "Wisp Wallet 1.0.1 Stable (Android build 38)",
       "publishedAt": "2026-12-24T14:43:29Z",
-      "prerelease": true,
+      "prerelease": false,
       "url": "https://github.com/windvex/wisp-wallet-releases/releases/tag/v1.0.1-github.23",
       "downloads": 0,
       "apkAssets": [
