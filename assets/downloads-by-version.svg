@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="1056" viewBox="0 0 960 1056" role="img" aria-labelledby="title description">
   <title id="title">Wisp Wallet APK downloads by version</title>
-  <desc id="description">Bar chart generated from GitHub release asset download counts. Total 205 downloads across 21 versions.</desc>
+  <desc id="description">Bar chart generated from GitHub release asset download counts. Total 207 downloads across 21 versions.</desc>
   <style>
     .title { font: 700 24px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill: #1f2328; }
     .subtitle,.axis { font: 12px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; fill: #59636e; }
@@ -15,7 +15,7 @@
   </style>
   <rect width="100%" height="100%" rx="14" fill="#ffffff" fill-opacity="0"/>
   <text x="28" y="36" class="title">APK downloads by version</text>
-  <text x="28" y="58" class="subtitle">Exact GitHub asset counts · APK files only · updated 2026-12-24</text>
+  <text x="28" y="58" class="subtitle">Exact GitHub asset counts · APK files only · updated 2026-12-25</text>
   <line x1="250.00" y1="68" x2="250.00" y2="1002" stroke="#d0d7de" stroke-dasharray="4 5"/>
   <text x="250.00" y="1026" text-anchor="middle" class="axis">0</text>
   <line x1="402.59" y1="68" x2="402.59" y2="1002" stroke="#d0d7de" stroke-dasharray="4 5"/>
@@ -87,7 +87,7 @@
   <rect x="250" y="914" width="15.26" height="26" rx="6" fill="#2ea44f"/>
   <text x="275.26" y="933" class="value">2</text>
   <text x="236" y="977" text-anchor="end" class="label">v1.0.1-github.23</text>
-  <rect x="250" y="958" width="15.26" height="26" rx="6" fill="#2ea44f"/>
-  <text x="275.26" y="977" class="value">2</text>
+  <rect x="250" y="958" width="30.52" height="26" rx="6" fill="#2ea44f"/>
+  <text x="290.52" y="977" class="value">4</text>
   <text x="559" y="1046" text-anchor="middle" class="axis">Downloads</text>
 </svg>
